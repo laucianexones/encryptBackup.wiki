@@ -14,3 +14,5 @@ print(b.decode('utf-8'))
 ıüğşçö
 
 ```
+
+http://eli.thegreenplace.net/2012/01/30/the-bytesstr-dichotomy-in-python-3
